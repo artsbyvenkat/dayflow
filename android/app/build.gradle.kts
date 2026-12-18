@@ -8,7 +8,7 @@ plugins {
 
 android {
     namespace = "app.dayflow.dayflow"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
